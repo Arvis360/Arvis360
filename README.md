@@ -8,7 +8,7 @@ Je conçois et développe des sites et plateformes web complets, de la maquette 
 
 **AfriTrip** : plateforme de tourisme tout-en-un (réservation d'hébergements, transports, restaurants, activités et circuits, planificateur de voyage, espace partenaires). Conception et développement complets, jusqu'à la mise en ligne. En ligne sur [www.afritrip.site](https://www.afritrip.site). Présentation : [afritrip-vitrine](https://github.com/Arvis360/afritrip-vitrine)
 
-**Site institutionnel de BeCG International** : site web d'un cabinet de conseil basé au Bénin. Conception et développement complets. Présentation : [becg-site-vitrine](https://github.com/Arvis360/becg-site-vitrine)
+**Site institutionnel de BeCG International** : site web d'un cabinet de conseil basé au Bénin. Conception et développement complets. En ligne sur [becg-i.com](https://becg-i.com). Présentation : [becg-site-vitrine](https://github.com/Arvis360/becg-site-vitrine)
 
 Le code source de ces projets est privé. Les dépôts de présentation décrivent chaque réalisation, ses fonctionnalités et les technologies utilisées.
 
